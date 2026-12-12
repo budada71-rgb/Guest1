@@ -1,0 +1,10 @@
+# GuestGen Proxy Configuration
+# One proxy per line. Supported formats:
+#   http://ip:port
+#   http://user:password@ip:port
+#   socks5://ip:port
+#   socks5://user:password@ip:port
+#
+# Notes:
+# - 11 regions (IND, BR, ME, PK, TH, VN, TW, ID, SAC, CIS/RU, BD) lock natively WITHOUT proxies.
+# - EU, US, NA, and SG enforce IP subnet checks in Garena's backend. To lock those 4 regions in-game, add proxies from those countries here.
